@@ -7,9 +7,9 @@
     "build": "bun clean && next build",
     "start": "next start",
     "clean": "rm -rf .next && rm -rf out",
-    "prepare": "test -d .git && husky || true",
-    "f": "oxfmt --write .",
-    "f:check": "oxfmt --check .",
+    "prepare": "test -d .git && git config core.hooksPath .githooks || true",
+    "f": "bun fmt",
+    "f:check": "bun fmt --check",
     "lint:fix": "oxlint --fix .",
     "lint": "oxlint .",
     "types": "tsc --project tsconfig.backend.json --noEmit",
@@ -49,9 +49,6 @@
     "@types/react": "^19.3.3",
     "@types/react-calendar": "^4.1.0",
     "@types/react-dom": "^19.3.0",
-    "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
-    "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   }
