@@ -8,7 +8,7 @@ WORKDIR /app
 # Copy package files for better caching
 COPY package.json bun.lock ./
 
-# Install production dependencies only (skip lifecycle scripts like prepare/husky)
+# Install production dependencies only (skip lifecycle scripts like prepare/.githooks)
 RUN bun install --frozen-lockfile --production --ignore-scripts
 
 # ============================================
