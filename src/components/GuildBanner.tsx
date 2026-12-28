@@ -1,9 +1,9 @@
-import { FiSettings as SettingsIcon } from 'react-icons/fi';
-import { Flex, Heading, Text } from '@chakra-ui/react';
-import { Button, Group, Icon } from '@chakra-ui/react';
-import { guild as view } from '@/config/translations/guild';
-import { useRouter } from 'next/router';
+import { Button, Flex, Group, Heading, Icon, Text } from '@chakra-ui/react';
 import Link from 'next/link';
+import { useRouter } from 'next/router';
+import { FiSettings as SettingsIcon } from 'react-icons/fi';
+
+import { guild as view } from '@/config/translations/guild';
 
 export function Banner() {
   const { guild } = useRouter().query as { guild: string };

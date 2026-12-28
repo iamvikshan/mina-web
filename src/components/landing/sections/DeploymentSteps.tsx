@@ -2,19 +2,21 @@
 
 import {
   Box,
+  Button,
   Container,
   Grid,
-  VStack,
   HStack,
-  Text,
-  Button,
   Icon,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
 import Link from 'next/link';
-import { LuLink, LuSettings, LuRocket, LuClock } from 'react-icons/lu';
-import { FaDiscord } from 'react-icons/fa';
 import type { IconType } from 'react-icons';
+import { FaDiscord } from 'react-icons/fa';
+import { LuClock, LuLink, LuRocket, LuSettings } from 'react-icons/lu';
+
 import { getInviteUrl } from '@/config/permalinks';
+
 import { animations, staggeredFadeIn } from '../keyframes';
 
 interface Step {

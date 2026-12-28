@@ -1,6 +1,7 @@
 import { Box, Center } from '@chakra-ui/react';
-import AppLayout from '../app';
 import { ReactNode } from 'react';
+
+import AppLayout from '../app';
 import GuildNavbar from './guild-navbar';
 import { InGuildSidebar } from './guild-sidebar';
 

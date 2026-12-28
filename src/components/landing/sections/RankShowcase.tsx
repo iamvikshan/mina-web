@@ -1,25 +1,27 @@
 'use client';
 
-import Link from 'next/link';
 import {
   Box,
+  Button,
   Container,
   Grid,
-  VStack,
   HStack,
-  Text,
   Icon,
   Image,
-  Button,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
+import Link from 'next/link';
 import {
-  LuTrophy,
-  LuSparkles,
   LuAward,
-  LuCheck,
   LuChartBar,
+  LuCheck,
+  LuSparkles,
+  LuTrophy,
 } from 'react-icons/lu';
+
 import { ImagePaths } from '@/utils/cdn';
+
 import { animations, staggeredFadeIn } from '../keyframes';
 
 interface Rank {

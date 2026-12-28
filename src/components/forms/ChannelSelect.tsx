@@ -1,18 +1,20 @@
+import { Icon } from '@chakra-ui/react';
+import { Props as SelectProps, SelectInstance } from 'chakra-react-select';
+import { useRouter } from 'next/router';
+import { forwardRef, useMemo } from 'react';
+import { useController } from 'react-hook-form';
 import { BsChatLeftText as ChatIcon } from 'react-icons/bs';
+import { MdRecordVoiceOver } from 'react-icons/md';
+
 import { GuildChannel } from '@/api/bot';
 import { ChannelTypes } from '@/api/discord';
-import { Option, SelectField } from '@/components/forms/SelectField';
-import { forwardRef, useMemo } from 'react';
-import { MdRecordVoiceOver } from 'react-icons/md';
 import { useGuildChannelsQuery } from '@/api/hooks';
-import { Icon } from '@chakra-ui/react';
-import { useRouter } from 'next/router';
-import { SelectInstance, Props as SelectProps } from 'chakra-react-select';
-import { Override } from '@/utils/types';
-import { ControlledInput } from './types';
-import { FormCard } from './Form';
-import { useController } from 'react-hook-form';
+import { Option, SelectField } from '@/components/forms/SelectField';
 import { common } from '@/config/translations/common';
+import { Override } from '@/utils/types';
+
+import { FormCard } from './Form';
+import { ControlledInput } from './types';
 
 /**
  * Render an options

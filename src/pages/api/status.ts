@@ -6,6 +6,7 @@
  */
 
 import type { NextApiRequest, NextApiResponse } from 'next';
+
 import { getUptimeStats } from '@/lib/uptime';
 
 export interface StatusResponse {

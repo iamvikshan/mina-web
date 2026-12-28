@@ -1,9 +1,9 @@
 'use client';
 
 import { Button, Icon } from '@chakra-ui/react';
-import { FaDiscord } from 'react-icons/fa';
-import { LuArrowRight, LuShield, LuStar, LuArrowLeft } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
+import { FaDiscord } from 'react-icons/fa';
+import { LuArrowLeft, LuArrowRight, LuShield, LuStar } from 'react-icons/lu';
 
 type IconName = 'discord' | 'arrow-right' | 'arrow-left' | 'shield' | 'star';
 

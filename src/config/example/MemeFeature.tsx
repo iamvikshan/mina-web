@@ -1,11 +1,12 @@
 import { SimpleGrid } from '@chakra-ui/react';
-import { MemeFeature, UseFormRender, memeFeatureSchema } from '@/config/types';
-import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
+import type { OptionBase } from 'chakra-react-select';
+import { useForm } from 'react-hook-form';
+
 import { ChannelSelectForm } from '@/components/forms/ChannelSelect';
 import { FormCardController } from '@/components/forms/Form';
 import { SelectField } from '@/components/forms/SelectField';
-import type { OptionBase } from 'chakra-react-select';
+import { MemeFeature, memeFeatureSchema, UseFormRender } from '@/config/types';
 
 type Option = OptionBase & {
   label: string;

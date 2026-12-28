@@ -1,4 +1,5 @@
 import { Center, CenterProps, Spinner, Text, VStack } from '@chakra-ui/react';
+
 import { common } from '@/config/translations/common';
 
 export function LoadingPanel(props: CenterProps) {

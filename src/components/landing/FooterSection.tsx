@@ -1,24 +1,26 @@
 'use client';
 
-import { useEffect, useState } from 'react';
 import {
+  Badge,
   Box,
   Container,
   Flex,
   Grid,
   HStack,
-  VStack,
-  Text,
   Link,
-  Badge,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
+import { useEffect, useState } from 'react';
 import { FaDiscord, FaGithub, FaTwitter } from 'react-icons/fa';
-import { LuMusic, LuCoffee, LuStar } from 'react-icons/lu';
+import { LuCoffee, LuMusic, LuStar } from 'react-icons/lu';
+
+import { footerLinks, socialLinks } from '@/config/navigation';
+import { SITE, URLS } from '@/config/site';
+
+import { AminaStatusCard } from './AminaStatusCard';
 import { BrandLogo } from './BrandLogo';
 import { FooterSocialLink } from './FooterSocialLink';
-import { AminaStatusCard } from './AminaStatusCard';
-import { SITE, URLS } from '@/config/site';
-import { footerLinks, socialLinks } from '@/config/navigation';
 
 const isExternalUrl = (url: string): boolean => {
   return url.startsWith('http') || url.startsWith('https');

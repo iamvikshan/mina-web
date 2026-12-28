@@ -8,5 +8,11 @@ trailingComma = "es5"
 bracketSpacing = true
 arrowParens = "always"
 endOfLine = "lf"
-sortPackageJson = false
+sortPackageJson = true
 ignorePatterns = ["hono/"]
+
+[fmt.sortImports]
+internalPattern = ["~/", "@/", "@/*", "@public/*"]
+
+[fmt.sortTailwindcss]
+stylesheet = "./src/styles/global.css"

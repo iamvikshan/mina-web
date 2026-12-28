@@ -1,11 +1,18 @@
+import {
+  Group,
+  Icon,
+  Input,
+  InputElement,
+  Popover,
+  Text,
+} from '@chakra-ui/react';
 import { Calendar, CalendarProps } from 'react-calendar';
+import { useController } from 'react-hook-form';
+import { AiTwotoneCalendar as CalendarIcon } from 'react-icons/ai';
+import { MdChevronLeft, MdChevronRight } from 'react-icons/md';
+
 import { FormCard } from './Form';
 import { ControlledInput } from './types';
-import { Icon, Input, InputElement, Group, Popover } from '@chakra-ui/react';
-import { MdChevronLeft, MdChevronRight } from 'react-icons/md';
-import { Text } from '@chakra-ui/react';
-import { AiTwotoneCalendar as CalendarIcon } from 'react-icons/ai';
-import { useController } from 'react-hook-form';
 
 export function DatePicker(props: CalendarProps) {
   return (
@@ -62,7 +69,6 @@ export const SmallDatePickerForm: ControlledInput<
   return (
     <FormCard {...control} error={fieldState.error?.message}>
       <Popover.Root>
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Popover.Trigger asChild>
           <Group attached w="full">
             <Input
@@ -76,7 +82,6 @@ export const SmallDatePickerForm: ControlledInput<
             </InputElement>
           </Group>
         </Popover.Trigger>
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Popover.Content>
           <Popover.Body>
             <DatePicker inputRef={ref} {...field} {...props} />

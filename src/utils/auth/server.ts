@@ -1,10 +1,11 @@
+import type { IncomingMessage } from 'http';
+
+import type { HttpContext } from 'cookies-next';
 import { deleteCookie, setCookie } from 'cookies-next/server';
 import { NextApiRequest, NextApiResponse } from 'next';
 import { NextApiRequestCookies } from 'next/dist/server/api-utils';
 import { NextRequest } from 'next/server';
 import { z } from 'zod';
-import type { HttpContext } from 'cookies-next';
-import type { IncomingMessage } from 'http';
 
 export const API_ENDPOINT = 'https://discord.com/api/v10';
 export const CLIENT_ID = process.env.CLIENT_ID ?? '';

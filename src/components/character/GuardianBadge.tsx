@@ -2,6 +2,7 @@
 
 import { Box, Flex, Image, Text } from '@chakra-ui/react';
 import { keyframes } from '@emotion/react';
+
 import type { GuardianRank } from '@/lib/ranks';
 import { ImagePaths } from '@/utils/cdn';
 

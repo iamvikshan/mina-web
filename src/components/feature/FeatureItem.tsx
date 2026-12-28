@@ -1,10 +1,18 @@
-import { Box, Center, Flex, Text } from '@chakra-ui/react';
-import { Button, ButtonGroup, Card } from '@chakra-ui/react';
-import { IdFeature } from '@/utils/common';
+import {
+  Box,
+  Button,
+  ButtonGroup,
+  Card,
+  Center,
+  Flex,
+  Text,
+} from '@chakra-ui/react';
+import Router from 'next/router';
 import { IoOpen, IoOptions } from 'react-icons/io5';
+
 import { useEnableFeatureMutation } from '@/api/hooks';
 import { guild as view } from '@/config/translations/guild';
-import Router from 'next/router';
+import { IdFeature } from '@/utils/common';
 
 export function FeatureItem({
   guild,

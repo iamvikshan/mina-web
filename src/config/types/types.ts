@@ -1,6 +1,8 @@
-import { CustomFeatures } from './custom-types';
-import { Guild } from '@/api/discord';
 import { ReactElement, ReactNode } from 'react';
+
+import { Guild } from '@/api/discord';
+
+import { CustomFeatures } from './custom-types';
 
 export type AppConfig = {
   /**

@@ -1,19 +1,20 @@
 import { Icon, Image } from '@chakra-ui/react';
+import { Props as SelectProps, SelectInstance } from 'chakra-react-select';
+import { useRouter } from 'next/router';
+import { forwardRef } from 'react';
+import { useController } from 'react-hook-form';
+import { BsPeopleFill } from 'react-icons/bs';
+
+import { Role } from '@/api/bot';
 import { useGuildRolesQuery } from '@/api/hooks';
 import { Option, SelectField } from '@/components/forms/SelectField';
-import { toRGB } from '@/utils/common';
-import { Role } from '@/api/bot';
-import { useRouter } from 'next/router';
-import { Params } from '@/pages/guilds/[guild]/features/[feature]';
-import { forwardRef } from 'react';
-import { SelectInstance, Props as SelectProps } from 'chakra-react-select';
-import { Override } from '@/utils/types';
-import { ControlledInput } from './types';
-import { FormCard } from './Form';
-import { useController } from 'react-hook-form';
 import { common } from '@/config/translations/common';
+import { Params } from '@/pages/guilds/[guild]/features/[feature]';
+import { toRGB } from '@/utils/common';
+import { Override } from '@/utils/types';
 
-import { BsPeopleFill } from 'react-icons/bs';
+import { FormCard } from './Form';
+import { ControlledInput } from './types';
 
 type Props = Override<
   SelectProps<Option, false>,

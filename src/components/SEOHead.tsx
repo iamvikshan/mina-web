@@ -1,6 +1,7 @@
 import Head from 'next/head';
 import { useRouter } from 'next/router';
-import { SITE, OG } from '@/config/site';
+
+import { OG, SITE } from '@/config/site';
 
 /**
  * SEO Head Component

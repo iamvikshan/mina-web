@@ -1,20 +1,21 @@
 import {
-  Heading,
+  Avatar,
   Button,
   Card,
-  Avatar,
   Flex,
+  Heading,
   SimpleGrid,
   Skeleton,
   Text,
 } from '@chakra-ui/react';
-import { config } from '@/config/common';
+import Link from 'next/link';
+
+import { iconUrl } from '@/api/discord';
 import { useGuilds } from '@/api/hooks';
+import AppLayout from '@/components/layout/app';
+import { config } from '@/config/common';
 import HomeView from '@/config/example/HomeView';
 import { NextPageWithLayout } from '@/pages/_app';
-import AppLayout from '@/components/layout/app';
-import { iconUrl } from '@/api/discord';
-import Link from 'next/link';
 
 const HomePage: NextPageWithLayout = () => {
   //used for example only, you should remove it
@@ -41,9 +42,7 @@ export function GuildSelect() {
                   gap={3}
                 >
                   <Avatar.Root size="md">
-                    {/* @ts-expect-error Chakra v3 types don't expose src on Avatar.Image */}
                     <Avatar.Image src={iconUrl(guild)} />
-                    {/* @ts-expect-error Chakra v3 types don't include children on Avatar.Fallback */}
                     <Avatar.Fallback>{guild.name.slice(0, 2)}</Avatar.Fallback>
                   </Avatar.Root>
                   <Text fontWeight="600">{guild.name}</Text>

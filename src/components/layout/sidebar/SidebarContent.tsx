@@ -11,18 +11,20 @@ import {
   Text,
   VStack,
 } from '@chakra-ui/react';
-import { useActiveSidebarItem, SidebarItemInfo } from '@/utils/router';
-import { useGuilds, useSelfUserQuery } from '@/api/hooks';
-import { SearchBar } from '@/components/forms/SearchBar';
-import { useMemo, useState } from 'react';
-import { config } from '@/config/common';
-import { FiSettings as SettingsIcon } from 'react-icons/fi';
-import { avatarUrl } from '@/api/discord';
-import { GuildItem, GuildItemsSkeleton } from './GuildItem';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
-import { SidebarItem } from './SidebarItem';
+import { useMemo, useState } from 'react';
+import { FiSettings as SettingsIcon } from 'react-icons/fi';
+
+import { avatarUrl } from '@/api/discord';
+import { useGuilds, useSelfUserQuery } from '@/api/hooks';
+import { SearchBar } from '@/components/forms/SearchBar';
+import { config } from '@/config/common';
 import items from '@/config/sidebar-items';
+import { SidebarItemInfo, useActiveSidebarItem } from '@/utils/router';
+
+import { GuildItem, GuildItemsSkeleton } from './GuildItem';
+import { SidebarItem } from './SidebarItem';
 
 export function SidebarContent() {
   const [filter, setFilter] = useState('');
@@ -93,8 +95,7 @@ export function BottomCard() {
   return (
     <Card.Root pos="sticky" left={0} bottom={0} w="full" py={2}>
       <Card.Body as={HStack}>
-        <Avatar.Root size="sm" name={user.username}>
-          {/* @ts-expect-error Chakra v3 types don't expose src/alt on Avatar.Image */}
+        <Avatar.Root size="sm">
           <Avatar.Image src={avatarUrl(user)} alt={user.username} />
           <Avatar.Fallback name={user.username} />
         </Avatar.Root>

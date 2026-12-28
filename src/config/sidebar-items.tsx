@@ -1,6 +1,7 @@
 import { Icon } from '@chakra-ui/react';
+import { MdDashboard, MdPerson } from 'react-icons/md';
+
 import { common } from '@/config/translations/common';
-import { MdPerson, MdDashboard } from 'react-icons/md';
 import { SidebarItemInfo } from '@/utils/router';
 
 const items: SidebarItemInfo[] = [

@@ -1,9 +1,11 @@
-import { Drawer, Flex, Spacer, CloseButton } from '@chakra-ui/react';
-import { BottomCard, SidebarContent } from './SidebarContent';
-import { AnimatePresence, motion } from 'framer-motion';
-import { usePageStore } from '@/stores';
+import { CloseButton, Drawer, Flex, Spacer } from '@chakra-ui/react';
+import { AnimatePresence, motion } from 'motion/react';
 import { ReactNode } from 'react';
 import { useShallow } from 'zustand/react/shallow';
+
+import { usePageStore } from '@/stores';
+
+import { BottomCard, SidebarContent } from './SidebarContent';
 
 export function Sidebar({ sidebar }: { sidebar?: ReactNode }) {
   return (
@@ -49,11 +51,8 @@ export function SidebarResponsive({ sidebar }: { sidebar?: ReactNode }) {
   return (
     <Drawer.Root open={isOpen} onOpenChange={handleOpenChange}>
       <Drawer.Backdrop />
-      {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
       <Drawer.Positioner>
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Drawer.Content w="285px" maxW="285px" bg="CardBackground">
-          {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
           <Drawer.CloseTrigger asChild position="absolute" top={2} right={2}>
             <CloseButton size="sm" />
           </Drawer.CloseTrigger>

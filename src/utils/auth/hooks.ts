@@ -1,8 +1,10 @@
 import { useMutation, useQuery } from '@tanstack/react-query';
-import { client, Keys } from '@/api/hooks';
-import { AccessToken } from './server';
-import { callReturn, callDefault } from '@/utils/fetch/core';
 import Router from 'next/router';
+
+import { client, Keys } from '@/api/hooks';
+import { callDefault, callReturn } from '@/utils/fetch/core';
+
+import { AccessToken } from './server';
 
 /**
  * Get discord oauth2 access token if logged in, otherwise return null

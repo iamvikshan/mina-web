@@ -1,25 +1,27 @@
 'use client';
 
-import { useState, useEffect } from 'react';
 import {
   Box,
-  HStack,
-  VStack,
-  Text,
-  Link,
   Button,
-  IconButton,
   Flex,
+  HStack,
+  IconButton,
+  Link,
+  Text,
   useDisclosure,
+  VStack,
 } from '@chakra-ui/react';
 import NextLink from 'next/link';
+import { useEffect, useState } from 'react';
 import { LuMenu, LuX } from 'react-icons/lu';
-import { BrandLogo } from './BrandLogo';
-import { ThemeSwitch } from '@/components/ThemeSwitch';
+
 import { UserMenu } from '@/components/menu/UserMenu';
-import { useSession } from '@/utils/auth/hooks';
-import { animations } from './keyframes';
+import { ThemeSwitch } from '@/components/ThemeSwitch';
 import { getDocsUrl } from '@/config/permalinks';
+import { useSession } from '@/utils/auth/hooks';
+
+import { BrandLogo } from './BrandLogo';
+import { animations } from './keyframes';
 
 interface NavLink {
   name: string;

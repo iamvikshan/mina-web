@@ -1,9 +1,9 @@
 import {
   Box,
+  Button,
   Container,
   Heading,
   Text,
-  Button,
   VStack,
 } from '@chakra-ui/react';
 import Link from 'next/link';

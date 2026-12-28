@@ -1,6 +1,7 @@
 'use client';
 
 import { Image, type ImageProps } from '@chakra-ui/react';
+
 import { ImagePaths } from '@/utils/cdn';
 
 interface BrandLogoProps extends Omit<ImageProps, 'src' | 'alt'> {

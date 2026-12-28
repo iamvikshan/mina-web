@@ -1,6 +1,6 @@
 {
   "name": "Ubuntu + Bun + Docker",
-  "image": "vikshan/ubuntu-bun:latest",
+  "image": "vikshan/ubun-tu:latest",
 
   "features": {
     "ghcr.io/devcontainers/features/sshd:1.1.0": {
@@ -21,14 +21,13 @@
         "jock.svg",
         "coderabbit.coderabbit-vscode",
         "Lakshmisankar.vscode-lucide-icons",
-        "oxc.oxc-vscode"
+        "oxc.oxc-vscode",
+        "tamasfe.even-better-toml"
       ]
     }
   },
 
-  // Use 'postCreateCommand' to run commands after the container is created.
-  "postCreateCommand": "bun upd && bun bs --default",
-
   // Set `remoteUser` to `root` to connect as root.
-  "remoteUser": "root"
+  "remoteUser": "root",
+  "postCreateCommand": "bun bs --default && bun install --frozen-lockfile"
 }

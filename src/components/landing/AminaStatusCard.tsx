@@ -1,8 +1,10 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
-import { Box, HStack, VStack, Text, Image } from '@chakra-ui/react';
+import { Box, HStack, Image, Text, VStack } from '@chakra-ui/react';
+import { useCallback, useEffect, useState } from 'react';
+
 import { ImagePaths } from '@/utils/cdn';
+
 import { animations } from './keyframes';
 
 const METRICS_API = '/api/metrics';

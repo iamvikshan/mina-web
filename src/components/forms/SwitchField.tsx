@@ -2,6 +2,7 @@
 import { Box, Flex, Switch, Text } from '@chakra-ui/react';
 import { ReactNode } from 'react';
 import { useController } from 'react-hook-form';
+
 import { Form } from './Form';
 import { ControlledInput } from './types';
 
@@ -17,8 +18,8 @@ export const SwitchFieldForm: ControlledInput<{}, boolean> = ({
 
   return (
     <Form
-      isInvalid={fieldState.invalid}
-      isRequired={control.required}
+      invalid={fieldState.invalid}
+      required={control.required}
       {...control.baseControl}
     >
       <Flex justify="space-between" align="center" borderRadius="16px" gap={3}>
@@ -37,7 +38,6 @@ export const SwitchFieldForm: ControlledInput<{}, boolean> = ({
         </Box>
         <Switch.Root size="md" checked={value} {...field} {...props}>
           <Switch.HiddenInput />
-          {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
           <Switch.Control>
             <Switch.Thumb />
           </Switch.Control>
@@ -77,7 +77,6 @@ export function SwitchField(props: {
         {...rest}
       >
         <Switch.HiddenInput />
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Switch.Control>
           <Switch.Thumb />
         </Switch.Control>

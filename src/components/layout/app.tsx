@@ -1,12 +1,14 @@
 import { Box, Flex } from '@chakra-ui/react';
-import { QueryStatus } from '@/components/panel/QueryPanel';
-import { useSelfUserQuery } from '@/api/hooks';
-import { LoadingPanel } from '@/components/panel/LoadingPanel';
-import { Navbar } from '@/components/layout/navbar';
-import { Sidebar, SidebarResponsive } from './sidebar';
-import { sidebarBreakpoint } from '@/theme/breakpoints';
 import { ReactNode } from 'react';
+
+import { useSelfUserQuery } from '@/api/hooks';
+import { Navbar } from '@/components/layout/navbar';
+import { LoadingPanel } from '@/components/panel/LoadingPanel';
+import { QueryStatus } from '@/components/panel/QueryPanel';
+import { sidebarBreakpoint } from '@/theme/breakpoints';
+
 import { DefaultNavbar } from './navbar/default';
+import { Sidebar, SidebarResponsive } from './sidebar';
 
 export default function AppLayout({
   navbar,

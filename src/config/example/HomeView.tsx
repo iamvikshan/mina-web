@@ -1,23 +1,24 @@
 import {
+  Button,
+  Card,
   Center,
   Circle,
   Flex,
   Grid,
   Heading,
   HStack,
-  Text,
-  Button,
-  Card,
   Icon,
+  Text,
 } from '@chakra-ui/react';
-import { config } from '@/config/common';
-import { StyledChart } from '@/components/chart/StyledChart';
-import { dashboard } from '@/config/translations/dashboard';
 import Link from 'next/link';
 import { BsMusicNoteBeamed } from 'react-icons/bs';
-import { IoOpen, IoPricetag } from 'react-icons/io5';
 import { FaRobot } from 'react-icons/fa';
+import { IoOpen, IoPricetag } from 'react-icons/io5';
 import { MdVoiceChat } from 'react-icons/md';
+
+import { StyledChart } from '@/components/chart/StyledChart';
+import { config } from '@/config/common';
+import { dashboard } from '@/config/translations/dashboard';
 import { GuildSelect } from '@/pages/dash';
 
 export default function HomeView() {

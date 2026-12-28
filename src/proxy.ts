@@ -1,4 +1,5 @@
-import { NextResponse, type NextRequest } from 'next/server';
+import { type NextRequest, NextResponse } from 'next/server';
+
 import { middleware_hasServerSession } from './utils/auth/server';
 
 //Pages need to be logged in before visiting

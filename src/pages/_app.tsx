@@ -1,13 +1,14 @@
 import { ChakraProvider } from '@chakra-ui/react';
-import { AppProps } from 'next/app';
-import { system } from '@/theme/config';
 import { QueryClientProvider } from '@tanstack/react-query';
-import { client } from '@/api/hooks';
 import { NextPage } from 'next';
-import { ReactNode } from 'react';
-import Head from 'next/head';
 import { ThemeProvider } from 'next-themes';
+import { AppProps } from 'next/app';
+import Head from 'next/head';
+import { ReactNode } from 'react';
+
+import { client } from '@/api/hooks';
 import { SITE } from '@/config/site';
+import { system } from '@/theme/config';
 
 import '@/styles/global.css';
 import 'react-calendar/dist/Calendar.css';

@@ -1,20 +1,29 @@
-import { RiErrorWarningFill as WarningIcon } from 'react-icons/ri';
-import { Box, Flex, Heading, Spacer, Text } from '@chakra-ui/react';
-import { ButtonGroup, Button, Icon } from '@chakra-ui/react';
 import {
-  FeatureConfig,
-  UseFormRenderResult,
-  CustomFeatures,
-} from '@/config/types';
+  Box,
+  Button,
+  ButtonGroup,
+  Flex,
+  Heading,
+  Icon,
+  Spacer,
+  Text,
+} from '@chakra-ui/react';
+import { AnimatePresence, motion } from 'motion/react';
+import { useRouter } from 'next/router';
 import { IoSave } from 'react-icons/io5';
+import { RiErrorWarningFill as WarningIcon } from 'react-icons/ri';
+
 import {
   useEnableFeatureMutation,
   useUpdateFeatureMutation,
 } from '@/api/hooks';
-import { Params } from '@/pages/guilds/[guild]/features/[feature]';
 import { feature as view } from '@/config/translations/feature';
-import { useRouter } from 'next/router';
-import { AnimatePresence, motion } from 'framer-motion';
+import {
+  CustomFeatures,
+  FeatureConfig,
+  UseFormRenderResult,
+} from '@/config/types';
+import { Params } from '@/pages/guilds/[guild]/features/[feature]';
 
 export function UpdateFeaturePanel({
   feature,
@@ -80,9 +89,7 @@ function Savebar({
   return (
     <AnimatePresence mode="wait">
       {canSave && (
-        <Box
-          as={motion.div}
-          // @ts-expect-error - motion props not typed on Box
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 20 }}
@@ -142,7 +149,7 @@ function Savebar({
               </Button>
             </ButtonGroup>
           </Flex>
-        </Box>
+        </motion.div>
       )}
     </AnimatePresence>
   );

@@ -1,5 +1,6 @@
-import { provider } from './provider';
 import { createI18n } from '@/utils/i18n';
+
+import { provider } from './provider';
 
 export const dashboard = createI18n(provider, {
   en: {

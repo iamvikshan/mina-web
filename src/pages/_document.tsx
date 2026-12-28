@@ -1,6 +1,7 @@
 // pages/_document.tsx
-import { Html, Head, Main, NextScript } from 'next/document';
-import { SITE, SEO } from '@/config/site';
+import { Head, Html, Main, NextScript } from 'next/document';
+
+import { SEO, SITE } from '@/config/site';
 import { ImagePaths } from '@/utils/cdn';
 
 /**

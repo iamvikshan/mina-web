@@ -6,16 +6,18 @@ import {
   Flex,
   Grid,
   HStack,
-  VStack,
-  Text,
-  Image,
   Icon,
+  Image,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
-import { LuShield, LuZap, LuMoon } from 'react-icons/lu';
+import { LuMoon, LuShield, LuZap } from 'react-icons/lu';
+
+import { getDocsUrl, getInviteUrl } from '@/config/permalinks';
 import { ImagePaths } from '@/utils/cdn';
-import { getInviteUrl, getDocsUrl } from '@/config/permalinks';
-import { animations } from '../keyframes';
+
 import { PrimaryBtn, SecondaryBtn } from '../buttons';
+import { animations } from '../keyframes';
 
 interface HeroAminaProps {
   formattedGuildCount: string;

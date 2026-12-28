@@ -1,4 +1,5 @@
 import { NextProxy, NextResponse } from 'next/server';
+
 import { middleware_hasServerSession } from './server';
 
 export const withAuth = (authUrl: string, middleware: NextProxy): NextProxy => {

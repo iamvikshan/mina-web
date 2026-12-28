@@ -1,16 +1,15 @@
-import { Icon } from '@chakra-ui/react';
-import { Center, Heading, Text } from '@chakra-ui/react';
-import { Button } from '@chakra-ui/react';
-import { LoadingPanel } from '@/components/panel/LoadingPanel';
-import { features } from '@/config/features';
-import { CustomFeatures, FeatureConfig } from '@/config/types';
+import { Button, Center, Heading, Icon, Text } from '@chakra-ui/react';
+import { useRouter } from 'next/router';
 import { BsSearch } from 'react-icons/bs';
+
 import { useEnableFeatureMutation, useFeatureQuery } from '@/api/hooks';
 import { UpdateFeaturePanel } from '@/components/feature/UpdateFeaturePanel';
-import { feature as view } from '@/config/translations/feature';
-import { useRouter } from 'next/router';
-import { NextPageWithLayout } from '@/pages/_app';
 import getGuildLayout from '@/components/layout/guild/get-guild-layout';
+import { LoadingPanel } from '@/components/panel/LoadingPanel';
+import { features } from '@/config/features';
+import { feature as view } from '@/config/translations/feature';
+import { CustomFeatures, FeatureConfig } from '@/config/types';
+import { NextPageWithLayout } from '@/pages/_app';
 
 export type Params = {
   guild: string;

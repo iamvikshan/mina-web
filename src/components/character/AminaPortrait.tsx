@@ -2,6 +2,7 @@
 
 import { Box, Image, useToken } from '@chakra-ui/react';
 import { keyframes } from '@emotion/react';
+
 import { ImagePaths } from '@/utils/cdn';
 
 // ============================================================================

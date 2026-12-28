@@ -2,6 +2,7 @@
 
 import { Box, Flex, Image, Text } from '@chakra-ui/react';
 import { keyframes } from '@emotion/react';
+
 import type { Achievement } from '@/lib/achievements';
 import { getRarityColor } from '@/lib/achievements';
 import { ImagePaths } from '@/utils/cdn';

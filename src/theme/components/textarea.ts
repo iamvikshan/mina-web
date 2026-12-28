@@ -1,5 +1,6 @@
 import { defineRecipe } from '@chakra-ui/react';
-import { light, dark } from '../colors';
+
+import { dark, light } from '../colors';
 
 export const textareaStyles = defineRecipe({
   className: 'textarea',

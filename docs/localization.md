@@ -15,8 +15,9 @@ Create the translation config (Default folder: [src/config/translations](./src/c
 > test.ts
 
 ```ts
-import { provider } from './provider'; //import the provider
 import { createI18n } from '@/utils/i18n';
+
+import { provider } from './provider'; //import the provider
 
 export const test = createI18n(provider, {
   en: {

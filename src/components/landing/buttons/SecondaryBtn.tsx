@@ -1,16 +1,16 @@
 'use client';
 
 import { Button, Icon, Link as ChakraLink } from '@chakra-ui/react';
+import type { IconType } from 'react-icons';
 import {
-  LuFileText,
-  LuLayoutDashboard,
-  LuBookOpen,
   LuBook,
+  LuBookOpen,
   LuChartBar,
+  LuFileText,
   LuHousePlug,
+  LuLayoutDashboard,
   LuSettings,
 } from 'react-icons/lu';
-import type { IconType } from 'react-icons';
 
 type SecondaryIconName =
   | 'file-text'

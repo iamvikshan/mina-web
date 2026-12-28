@@ -10,7 +10,12 @@
     },
     {
       "description": "Group forms, dropzones, calendars, and picker input systems specific to this project",
-      "matchPackageNames": ["react-hook-form", "react-dropzone", "react-calendar", "react-colorful"],
+      "matchPackageNames": [
+        "react-hook-form",
+        "react-dropzone",
+        "react-calendar",
+        "react-colorful"
+      ],
       "matchPackagePatterns": ["^@hookform/"],
       "groupName": "dashboard inputs and forms",
       "labels": ["dependencies", "forms"]

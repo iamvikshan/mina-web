@@ -1,4 +1,5 @@
 import { NextApiRequest, NextApiResponse } from 'next';
+
 import { getServerSession } from '@/utils/auth/server';
 
 export default async function handler(

@@ -1,26 +1,31 @@
-import { Flex, Grid, Spacer, Text, VStack } from '@chakra-ui/react';
 import {
   Avatar,
+  Box,
   Button,
   Card,
   Field,
-  Image,
+  Flex,
+  Grid,
   Icon,
-  Box,
+  Image,
+  Spacer,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
+import { useTheme } from 'next-themes';
+import { IoLogOut } from 'react-icons/io5';
+import { useShallow } from 'zustand/react/shallow';
+
 import { avatarUrl, bannerUrl } from '@/api/discord';
+import { useSelfUser } from '@/api/hooks';
 import { SelectField } from '@/components/forms/SelectField';
 import { SwitchField } from '@/components/forms/SwitchField';
-import { languages, names, useLang } from '@/config/translations/provider';
-import { profile } from '@/config/translations/profile';
-import { IoLogOut } from 'react-icons/io5';
-import { useSettingsStore } from '@/stores';
-import { NextPageWithLayout } from '@/pages/_app';
 import AppLayout from '@/components/layout/app';
+import { profile } from '@/config/translations/profile';
+import { languages, names, useLang } from '@/config/translations/provider';
+import { NextPageWithLayout } from '@/pages/_app';
+import { useSettingsStore } from '@/stores';
 import { useLogoutMutation } from '@/utils/auth/hooks';
-import { useSelfUser } from '@/api/hooks';
-import { useTheme } from 'next-themes';
-import { useShallow } from 'zustand/react/shallow';
 
 /**
  * User info and general settings here
@@ -62,9 +67,7 @@ const ProfilePage: NextPageWithLayout = () => {
               '--ring-width': '6px',
             }}
           >
-            {/* @ts-expect-error Chakra v3 types don't expose src on Avatar.Image */}
             <Avatar.Image src={avatarUrl(user)} />
-            {/* @ts-expect-error Chakra v3 types don't include children on Avatar.Fallback */}
             <Avatar.Fallback>{user.username.slice(0, 2)}</Avatar.Fallback>
           </Avatar.Root>
           <Text fontWeight="600" fontSize="2xl">

@@ -1,4 +1,6 @@
 import { NextApiRequest, NextApiResponse } from 'next';
+import { z } from 'zod';
+
 import {
   AccessToken,
   API_ENDPOINT,
@@ -6,8 +8,6 @@ import {
   CLIENT_SECRET,
   setServerSession,
 } from '@/utils/auth/server';
-import { i18n } from 'next.config';
-import { z } from 'zod';
 import { getAbsoluteUrl } from '@/utils/get-absolute-url';
 
 async function exchangeToken(code: string): Promise<AccessToken> {
@@ -43,10 +43,8 @@ const querySchema = z.object({
     .optional()
     //Handle unsupported locales
     .transform((v) => {
-      if (i18n === null || i18n === undefined || v === null || v === undefined)
-        return undefined;
-
-      return i18n.locales.find((locale) => locale === v);
+      if (v === null || v === undefined) return undefined;
+      return (['en', 'cn', 'ja'] as const).find((locale) => locale === v);
     }),
 });
 

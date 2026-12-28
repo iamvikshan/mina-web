@@ -7,10 +7,11 @@ import {
   Skeleton,
   Text,
 } from '@chakra-ui/react';
-import { UserInfo, avatarUrl } from '@/api/discord';
-import { common } from '@/config/translations/common';
 import Link from 'next/link';
+
+import { avatarUrl, UserInfo } from '@/api/discord';
 import { useSelfUserQuery } from '@/api/hooks';
+import { common } from '@/config/translations/common';
 import { useLogoutMutation } from '@/utils/auth/hooks';
 
 export function UserMenu(props: { color: string; shadow: string; bg: string }) {
@@ -23,21 +24,13 @@ export function UserMenu(props: { color: string; shadow: string; bg: string }) {
 
   return (
     <Menu.Root>
-      {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
       <Menu.Trigger cursor="pointer" p="0px" rounded="full" focusRing="outside">
-        <Avatar.Root
-          colorPalette="brand"
-          w="40px"
-          h="40px"
-          name={user.username}
-        >
-          {/* @ts-expect-error Chakra v3 types don't expose src/alt on Avatar.Image */}
+        <Avatar.Root colorPalette="brand" w="40px" h="40px">
           <Avatar.Image src={avatarUrl(user)} alt={user.username} />
           <Avatar.Fallback name={user.username} />
         </Avatar.Root>
       </Menu.Trigger>
       <Portal>
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Menu.Positioner>
           <List
             user={user}
@@ -62,7 +55,6 @@ function List(props: {
   const logout = useLogoutMutation();
 
   return (
-    // @ts-expect-error Chakra v3 types don't include children on compound components
     <Menu.Content
       boxShadow={shadow}
       p="0px"
@@ -90,7 +82,6 @@ function List(props: {
         </Text>
       </Flex>
       <Flex flexDirection="column" p="10px">
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Menu.Item value="profile" asChild>
           <Link
             href={`/dash/profile`}
@@ -99,7 +90,6 @@ function List(props: {
             <Text fontSize="sm">{t.profile}</Text>
           </Link>
         </Menu.Item>
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Menu.Item
           value="logout"
           color="red.400"

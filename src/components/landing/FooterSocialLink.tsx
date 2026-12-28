@@ -1,6 +1,6 @@
 'use client';
 
-import { Link, Icon, type LinkProps } from '@chakra-ui/react';
+import { Icon, Link, type LinkProps } from '@chakra-ui/react';
 import type { IconType } from 'react-icons';
 
 interface FooterSocialLinkProps extends Omit<LinkProps, 'children'> {

@@ -1,9 +1,10 @@
 'use client';
 
+import { Box, Container, Grid, Icon, Text, VStack } from '@chakra-ui/react';
 import { useEffect, useRef, useState } from 'react';
-import { Box, Container, Grid, VStack, Text, Icon } from '@chakra-ui/react';
-import { LuShield, LuHammer, LuUsers, LuClock } from 'react-icons/lu';
 import type { IconType } from 'react-icons';
+import { LuClock, LuHammer, LuShield, LuUsers } from 'react-icons/lu';
+
 import { animations, staggeredFadeIn } from '../keyframes';
 
 interface Stat {

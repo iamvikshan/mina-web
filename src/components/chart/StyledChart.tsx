@@ -1,5 +1,5 @@
-import { useTheme } from 'next-themes';
 import { deepmerge } from 'deepmerge-ts';
+import { useTheme } from 'next-themes';
 import dynamic from 'next/dynamic';
 import type { Props as ChartProps } from 'react-apexcharts';
 

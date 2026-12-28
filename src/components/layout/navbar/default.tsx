@@ -7,12 +7,13 @@ import {
   Tag,
   Text,
 } from '@chakra-ui/react';
-import { Fragment, ReactNode } from 'react';
-import { useActiveSidebarItem } from '@/utils/router';
-import { IoHome } from 'react-icons/io5';
-import { FaChevronRight as ChevronRightIcon } from 'react-icons/fa';
-import { common } from '@/config/translations/common';
 import Link from 'next/link';
+import { Fragment, ReactNode } from 'react';
+import { FaChevronRight as ChevronRightIcon } from 'react-icons/fa';
+import { IoHome } from 'react-icons/io5';
+
+import { common } from '@/config/translations/common';
+import { useActiveSidebarItem } from '@/utils/router';
 
 export function DefaultNavbar() {
   const activeItem = useActiveSidebarItem();

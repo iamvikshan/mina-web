@@ -1,13 +1,14 @@
-import { Box, Center, Flex, Text, VStack } from '@chakra-ui/react';
-import { Icon, Image } from '@chakra-ui/react';
+import { Box, Center, Flex, Icon, Image, Text, VStack } from '@chakra-ui/react';
 import { ComponentProps } from 'react';
 import Dropzone, { DropzoneOptions } from 'react-dropzone';
+import { useController } from 'react-hook-form';
 import { FaFile } from 'react-icons/fa';
 import { MdUpload } from 'react-icons/md';
-import { FormCard } from './Form';
-import { useController } from 'react-hook-form';
-import { ControlledInput } from './types';
+
 import { useFileUrl } from '@/utils/use-file-url';
+
+import { FormCard } from './Form';
+import { ControlledInput } from './types';
 
 export type FilePickerFormProps = {
   options?: DropzoneOptions;

@@ -4,20 +4,22 @@ import {
   Box,
   Container,
   Grid,
-  VStack,
-  Text,
-  Link,
   Icon,
+  Link,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
-import { animations, staggeredFadeIn } from '../keyframes';
+import type { IconType } from 'react-icons';
 import {
+  LuChevronRight,
+  LuMessageSquare,
   LuShield,
   LuSwords,
-  LuMessageSquare,
-  LuChevronRight,
 } from 'react-icons/lu';
-import type { IconType } from 'react-icons';
+
 import { getDocsUrl } from '@/config/permalinks';
+
+import { animations, staggeredFadeIn } from '../keyframes';
 
 export interface GuardianFeature {
   icon: IconType;

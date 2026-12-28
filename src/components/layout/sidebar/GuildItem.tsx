@@ -1,6 +1,7 @@
 import { Avatar, Card, Flex, Skeleton, Text } from '@chakra-ui/react';
-import { Guild, iconUrl } from '@/api/discord';
 import Link from 'next/link';
+
+import { Guild, iconUrl } from '@/api/discord';
 
 export function GuildItem({
   guild,
@@ -21,8 +22,7 @@ export function GuildItem({
     >
       <Link href={href}>
         <Card.Body as={Flex} direction="column" gap={3}>
-          <Avatar.Root name={guild.name}>
-            {/* @ts-expect-error Chakra v3 types don't expose src/alt on Avatar.Image */}
+          <Avatar.Root>
             <Avatar.Image src={iconUrl(guild)} alt={guild.name} />
             <Avatar.Fallback name={guild.name} />
           </Avatar.Root>

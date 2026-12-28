@@ -1,9 +1,9 @@
 import { SimpleGrid } from '@chakra-ui/react';
-import { TextAreaForm } from '@/components/forms/TextAreaForm';
-import { UseFormRender, WelcomeMessageFeature } from '@/config/types';
-import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
+import { useForm } from 'react-hook-form';
 import { z } from 'zod';
+
+import { ChannelSelectForm } from '@/components/forms/ChannelSelect';
 import {
   ColorPickerForm,
   SmallColorPickerForm,
@@ -11,7 +11,8 @@ import {
 import { DatePickerForm } from '@/components/forms/DatePicker';
 import { FilePickerForm } from '@/components/forms/FilePicker';
 import { SwitchFieldForm } from '@/components/forms/SwitchField';
-import { ChannelSelectForm } from '@/components/forms/ChannelSelect';
+import { TextAreaForm } from '@/components/forms/TextAreaForm';
+import { UseFormRender, WelcomeMessageFeature } from '@/config/types';
 
 const schema = z.object({
   message: z.string().min(20),

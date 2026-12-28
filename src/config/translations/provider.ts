@@ -1,5 +1,6 @@
-import { initLanguages, initI18n } from '@/utils/i18n';
 import Router, { useRouter } from 'next/router';
+
+import { initI18n, initLanguages } from '@/utils/i18n';
 
 /**
  * Supported languages

@@ -1,4 +1,5 @@
 import { ReactElement, ReactNode } from 'react';
+
 import { Translation, TranslationModel } from './translations';
 
 export type I18nConfig<

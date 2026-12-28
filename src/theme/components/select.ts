@@ -1,4 +1,5 @@
 import { defineSlotRecipe } from '@chakra-ui/react';
+
 import { dark, light } from '@/theme/colors';
 
 export const selectStyles = defineSlotRecipe({

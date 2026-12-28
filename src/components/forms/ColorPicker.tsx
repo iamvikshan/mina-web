@@ -1,20 +1,21 @@
 import {
+  Box,
   Center,
   Flex,
+  Group,
   Input,
   InputAddon,
   Popover,
   Portal,
   SimpleGrid,
   Text,
-  Group,
-  Box,
 } from '@chakra-ui/react';
 import { HexAlphaColorPicker, HexColorPicker } from 'react-colorful';
-import { ColorPickerBaseProps } from 'react-colorful/dist/types';
-import { FormCard } from './Form';
-import { convertHexToRGBA } from '@/utils/common';
 import { useController } from 'react-hook-form';
+
+import { convertHexToRGBA } from '@/utils/common';
+
+import { FormCard } from './Form';
 import { ControlledInput } from './types';
 
 export type ColorPickerFormProps = Omit<ColorPickerProps, 'value' | 'onChange'>;
@@ -29,7 +30,6 @@ export const SmallColorPickerForm: ControlledInput<
   return (
     <FormCard {...control} error={fieldState.error?.message}>
       <Popover.Root>
-        {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
         <Popover.Trigger asChild>
           <Box>
             <Group attached>
@@ -44,9 +44,7 @@ export const SmallColorPickerForm: ControlledInput<
           </Box>
         </Popover.Trigger>
         <Portal>
-          {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
           <Popover.Positioner>
-            {/* @ts-expect-error Chakra v3 types don't include children on compound components */}
             <Popover.Content>
               <Popover.Body>
                 <ColorPicker
@@ -118,7 +116,7 @@ export function ColorPicker({
   supportAlpha,
   ...rest
 }: ColorPickerProps) {
-  const props: Partial<ColorPickerBaseProps<string>> = {
+  const props = {
     color: value ?? undefined,
     onChange,
     style: {

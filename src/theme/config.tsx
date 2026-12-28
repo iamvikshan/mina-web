@@ -1,4 +1,5 @@
 import { createSystem, defaultConfig, defineConfig } from '@chakra-ui/react';
+
 import { breakpoints } from './breakpoints';
 import { colors, dark, light } from './colors';
 import { avatarStyles } from './components/avatar';

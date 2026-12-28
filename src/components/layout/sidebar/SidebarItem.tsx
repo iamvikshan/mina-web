@@ -1,4 +1,4 @@
-import { Center, StackProps, HStack, Text } from '@chakra-ui/react';
+import { Center, HStack, StackProps, Text } from '@chakra-ui/react';
 import Link from 'next/link';
 import { ReactNode } from 'react';
 

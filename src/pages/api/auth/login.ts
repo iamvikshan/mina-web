@@ -1,4 +1,5 @@
 import { NextApiRequest, NextApiResponse } from 'next';
+
 import { CLIENT_ID } from '@/utils/auth/server';
 import { getAbsoluteUrl } from '@/utils/get-absolute-url';
 

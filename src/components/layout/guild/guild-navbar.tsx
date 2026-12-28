@@ -1,12 +1,19 @@
-import { FaChevronLeft as ChevronLeftIcon } from 'react-icons/fa';
-import { Box, Flex, Text } from '@chakra-ui/react';
-import { Avatar, Icon, SkeletonCircle } from '@chakra-ui/react';
-import { iconUrl } from '@/api/discord';
-import { useGuildPreview } from '@/api/hooks';
-import { motion } from 'framer-motion';
-import { ReactElement } from 'react';
+import {
+  Avatar,
+  Box,
+  Flex,
+  Icon,
+  SkeletonCircle,
+  Text,
+} from '@chakra-ui/react';
+import { motion } from 'motion/react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
+import { ReactElement } from 'react';
+import { FaChevronLeft as ChevronLeftIcon } from 'react-icons/fa';
+
+import { iconUrl } from '@/api/discord';
+import { useGuildPreview } from '@/api/hooks';
 
 export default function GuildNavbar({ back }: { back?: boolean }) {
   const { guild: selected } = useRouter().query as { guild: string };
@@ -26,12 +33,7 @@ export default function GuildNavbar({ back }: { back?: boolean }) {
       {guild === null || guild === undefined ? (
         <SkeletonCircle mr={3} />
       ) : (
-        <Avatar.Root
-          display={{ base: 'none', xl: 'block' }}
-          mr={3}
-          name={guild?.name}
-        >
-          {/* @ts-expect-error Chakra v3 types don't expose src/alt on Avatar.Image */}
+        <Avatar.Root display={{ base: 'none', xl: 'block' }} mr={3}>
           <Avatar.Image src={iconUrl(guild)} alt={guild?.name} />
           <Avatar.Fallback name={guild?.name} />
         </Avatar.Root>

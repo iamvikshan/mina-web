@@ -1,29 +1,31 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
-import Link from 'next/link';
 import {
   Box,
-  Container,
-  VStack,
-  HStack,
-  Text,
   Button,
-  Image,
+  Container,
+  HStack,
   Icon,
+  Image,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
+import Link from 'next/link';
+import { useEffect, useRef } from 'react';
+import { FaDiscord } from 'react-icons/fa';
 import {
-  LuHeart,
-  LuCheck,
   LuArrowRight,
   LuChartBar,
-  LuShield,
+  LuCheck,
+  LuHeart,
   LuLock,
+  LuShield,
   LuStar,
 } from 'react-icons/lu';
-import { FaDiscord } from 'react-icons/fa';
-import { ImagePaths } from '@/utils/cdn';
+
 import { getInviteUrl } from '@/config/permalinks';
+import { ImagePaths } from '@/utils/cdn';
+
 import { animations } from '../keyframes';
 
 const statusColors = {

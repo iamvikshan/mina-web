@@ -4,14 +4,16 @@ import {
   Box,
   Container,
   Grid,
-  VStack,
   HStack,
-  Text,
   Icon,
   Image,
+  Text,
+  VStack,
 } from '@chakra-ui/react';
 import { LuRadio, LuStar, LuUsers } from 'react-icons/lu';
+
 import { ImagePaths } from '@/utils/cdn';
+
 import { staggeredFadeIn } from '../keyframes';
 
 interface Testimonial {

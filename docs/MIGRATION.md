@@ -615,7 +615,7 @@ Landing Page (SSG)
 - [ ] Check dark mode compatibility
 - [ ] Validate SEO metadata
 - [ ] Performance audit (Core Web Vitals)
-- [ ] Run `bun check` - must pass
+- [ ] Run `bun gate` - must pass
 - [ ] Run `bun run build` - must pass
 
 ---
@@ -827,27 +827,26 @@ Landing Page (SSG)
 // Instead of: <LucideIcon name="shield" size={24} />
 // Use: <LuShield size={24} />
 
-// Common icons used in landing page:
-import {
-  LuShield, // Protection/Security
-  LuSwords, // Combat/Moderation
-  LuUsers, // Members/Community
-  LuServer, // Servers/Infrastructure
-  LuCrown, // Premium/Ranks
-  LuTrophy, // Achievements
-  LuStar, // Featured/Special
-  LuSettings, // Configuration
-  LuMessageSquare, // Chat/Messages
-  LuBell, // Notifications
-  LuZap, // Performance/Speed
-  LuGlobe, // Global/Network
-  LuGithub, // GitHub link
-  LuTwitter, // Twitter link (use LuX for X.com)
-  LuDiscord, // Discord - NOT IN react-icons, use custom or FaDiscord
-} from 'react-icons/lu';
-
 // For Discord icon, use:
 import { FaDiscord } from 'react-icons/fa';
+// Common icons used in landing page:
+import {
+  LuBell, // Notifications
+  LuCrown, // Premium/Ranks
+  LuDiscord, // Discord - NOT IN react-icons, use custom or FaDiscord
+  LuGithub, // GitHub link
+  LuGlobe, // Global/Network
+  LuMessageSquare, // Chat/Messages
+  LuServer, // Servers/Infrastructure
+  LuSettings, // Configuration
+  LuShield, // Protection/Security
+  LuStar, // Featured/Special
+  LuSwords, // Combat/Moderation
+  LuTrophy, // Achievements
+  LuTwitter, // Twitter link (use LuX for X.com)
+  LuUsers, // Members/Community
+  LuZap, // Performance/Speed
+} from 'react-icons/lu';
 ```
 
 ### Existing Components to REUSE (No Porting Needed)

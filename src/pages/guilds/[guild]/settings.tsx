@@ -1,13 +1,14 @@
 import { Box, Flex, Heading, SimpleGrid, Text } from '@chakra-ui/react';
-import { RoleSelectForm } from '@/components/forms/RoleSelect';
-import getGuildLayout from '@/components/layout/guild/get-guild-layout';
-import { NextPageWithLayout } from '@/pages/_app';
+import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { SwitchFieldForm } from '@/components/forms/SwitchField';
-import { InputForm } from '@/components/forms/InputForm';
+
 import { ChannelSelectForm } from '@/components/forms/ChannelSelect';
+import { InputForm } from '@/components/forms/InputForm';
+import { RoleSelectForm } from '@/components/forms/RoleSelect';
+import { SwitchFieldForm } from '@/components/forms/SwitchField';
+import getGuildLayout from '@/components/layout/guild/get-guild-layout';
+import { NextPageWithLayout } from '@/pages/_app';
 
 const schema = z.object({
   beta: z.boolean(),

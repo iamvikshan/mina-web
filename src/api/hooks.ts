@@ -1,6 +1,5 @@
-import { CustomFeatures, CustomGuildInfo } from '../config/types';
 import { QueryClient, useMutation, useQuery } from '@tanstack/react-query';
-import { UserInfo, getGuild, getGuilds, fetchUserInfo } from '@/api/discord';
+
 import {
   disableFeature,
   enableFeature,
@@ -10,8 +9,11 @@ import {
   getFeature,
   updateFeature,
 } from '@/api/bot';
+import { fetchUserInfo, getGuild, getGuilds, UserInfo } from '@/api/discord';
 import { GuildInfo } from '@/config/types';
 import { useAccessToken, useSession } from '@/utils/auth/hooks';
+
+import { CustomFeatures, CustomGuildInfo } from '../config/types';
 
 export const client = new QueryClient({
   defaultOptions: {

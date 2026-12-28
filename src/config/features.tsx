@@ -3,11 +3,13 @@ import { BsMusicNoteBeamed } from 'react-icons/bs';
 import { FaGamepad } from 'react-icons/fa';
 import { IoHappy } from 'react-icons/io5';
 import { MdAddReaction, MdMessage } from 'react-icons/md';
-import { FeaturesConfig } from './types';
+
 import { provider } from '@/config/translations/provider';
 import { createI18n } from '@/utils/i18n';
-import { useWelcomeMessageFeature } from './example/WelcomeMessageFeature';
+
 import { useMemeFeature } from './example/MemeFeature';
+import { useWelcomeMessageFeature } from './example/WelcomeMessageFeature';
+import { FeaturesConfig } from './types';
 
 /**
  * Support i18n (Localization)

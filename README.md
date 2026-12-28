@@ -2,7 +2,7 @@
 
 # Discord Bot Dashboard Template
 
-Using Typescript 5, Next.js 16, React 19 and Chakra ui 3
+Using Typescript 7, Next.js 16, React 19 and Chakra ui 3
 
 - Support Light/Dark theme
 - Multi languages support (i18n)

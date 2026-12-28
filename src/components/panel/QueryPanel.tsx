@@ -1,5 +1,6 @@
 import { UseQueryResult } from '@tanstack/react-query';
 import { ReactNode } from 'react';
+
 import { ErrorPanel } from './ErrorPanel';
 
 export function QueryStatus({

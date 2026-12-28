@@ -1,26 +1,27 @@
 import {
+  Button,
   Center,
   Flex,
   Heading,
+  Icon,
   SimpleGrid,
   Text,
-  Button,
-  Icon,
 } from '@chakra-ui/react';
+import { useRouter } from 'next/router';
+import { BsMailbox } from 'react-icons/bs';
+import { FaRobot } from 'react-icons/fa';
+
+import { useGuildInfoQuery } from '@/api/hooks';
+import { FeatureItem } from '@/components/feature/FeatureItem';
+import { Banner } from '@/components/GuildBanner';
+import getGuildLayout from '@/components/layout/guild/get-guild-layout';
 import { LoadingPanel } from '@/components/panel/LoadingPanel';
 import { QueryStatus } from '@/components/panel/QueryPanel';
 import { config } from '@/config/common';
 import { guild as view } from '@/config/translations/guild';
-import { BsMailbox } from 'react-icons/bs';
-import { FaRobot } from 'react-icons/fa';
-import { useGuildInfoQuery } from '@/api/hooks';
-import { useRouter } from 'next/router';
-import { getFeatures } from '@/utils/common';
-import { Banner } from '@/components/GuildBanner';
-import { FeatureItem } from '@/components/feature/FeatureItem';
 import type { CustomGuildInfo } from '@/config/types/custom-types';
 import { NextPageWithLayout } from '@/pages/_app';
-import getGuildLayout from '@/components/layout/guild/get-guild-layout';
+import { getFeatures } from '@/utils/common';
 
 const GuildPage: NextPageWithLayout = () => {
   const t = view.useTranslations();

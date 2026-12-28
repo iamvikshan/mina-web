@@ -1,19 +1,20 @@
 import type { GetStaticProps, InferGetStaticPropsType } from 'next';
 import Head from 'next/head';
+
 import {
-  LandingLayout,
-  HeroAmina,
-  GuardianArsenal,
-  DeploymentSteps,
   BattleStats,
-  RankShowcase,
-  GuardianTestimonials,
   CTAGuardian,
+  DeploymentSteps,
+  GuardianArsenal,
+  GuardianTestimonials,
+  HeroAmina,
+  LandingLayout,
+  RankShowcase,
 } from '@/components/landing';
-import { getBotStats, formatStatNumber } from '@/lib/botStats';
-import { getUptimeStats } from '@/lib/uptime';
 import { SEOHead } from '@/components/SEOHead';
-import { SEO, OG } from '@/config/site';
+import { OG, SEO } from '@/config/site';
+import { formatStatNumber, getBotStats } from '@/lib/botStats';
+import { getUptimeStats } from '@/lib/uptime';
 
 interface LandingPageProps {
   guildCount: number;

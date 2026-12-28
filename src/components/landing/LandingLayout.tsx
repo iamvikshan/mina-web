@@ -1,7 +1,8 @@
-import type { ReactNode } from 'react';
 import { Box } from '@chakra-ui/react';
-import { Header } from './Header';
+import type { ReactNode } from 'react';
+
 import { FooterSection } from './FooterSection';
+import { Header } from './Header';
 import { StatusPill } from './StatusPill';
 
 interface LandingLayoutProps {

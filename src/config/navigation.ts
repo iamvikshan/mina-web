@@ -5,8 +5,8 @@
  * Uses permalinks.ts for URL generation.
  */
 
-import { URLS } from './site';
 import { getInviteUrl, getSocialUrl } from './permalinks';
+import { URLS } from './site';
 
 export interface NavLink {
   name: string;

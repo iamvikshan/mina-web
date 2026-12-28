@@ -1,4 +1,5 @@
-import { ReactNode, ReactElement } from 'react';
+import { ReactElement, ReactNode } from 'react';
+
 import { I18nConfig } from './create';
 
 export type TranslationKey = string | number | symbol;

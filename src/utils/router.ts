@@ -1,6 +1,7 @@
 import { useRouter } from 'next/router';
-import items from '@/config/sidebar-items';
 import { ReactNode, useMemo } from 'react';
+
+import items from '@/config/sidebar-items';
 
 export function useActiveSidebarItem(): SidebarItemInfo | null {
   const route = useRouter().route;
