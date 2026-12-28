@@ -16,7 +16,6 @@
       "@/*": ["./src/*"],
       "@public/*": ["./public/*"]
     },
-    "esModuleInterop": true,
     "moduleResolution": "bundler"
   },
   "include": ["next-env.d.ts", "src/**/*.ts", "src/**/*.tsx"],
